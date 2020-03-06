@@ -1,5 +1,3 @@
-# Deezer Public API wrapper
-## Available methods
 
 ##### Album
 * album(`id`, `limit`, `index`)
