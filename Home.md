@@ -1,1 +1,2 @@
-Welcome to the deezer-public-api wiki!
+* [Available methods](./Available-methods)
+
